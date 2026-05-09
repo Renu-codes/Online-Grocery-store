@@ -1,0 +1,218 @@
+/* Use Poppins font globally */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fefefe;
+  color: #333;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* HERO SECTION */
+.hero-section {
+  min-height: 100vh;
+  position: relative;
+  background: url('/groceries-hero.jpg') center center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px;
+  padding-bottom: 80px;
+}
+
+/* Dark overlay on hero background */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* dark overlay */
+  z-index: 1;
+}
+
+/* Text inside hero should be above the overlay */
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Heading & paragraph styling */
+.hero-section h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.hero-section p {
+  font-size: 1.25rem;
+  color: #eee;
+}
+
+/* Button Styling */
+.hero-section .btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+}
+
+/* Section Headings */
+section h2 {
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Feature Icons */
+.bi {
+  color: #28a745;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
+/* Ensure product images are sized consistently */
+.product-img {
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* Card title and text formatting */
+.card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+/* Adjust heading sizes on smaller screens */
+@media (max-width: 768px) {
+  h1, .display-1, .display-2, .display-3 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
+/* Mobile navbar touch padding */
+.navbar-nav .nav-link {
+  padding: 10px 16px;
+  font-size: 1rem;
+}
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+.bg-light {
+  background-color: #f9f9f9 !important;
+}
+.card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+#testimonials .card {
+  transition: transform 0.3s ease;
+}
+
+#testimonials .card:hover {
+  transform: translateY(-5px);
+}
+#newsletter input {
+  max-width: 300px;
+  margin: auto;
+}
+
+#newsletter .form-control {
+  border-radius: 30px;
+  padding: 12px 20px;
+}
+
+#newsletter button {
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-weight: 600;
+}
+.floating-chat {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 999;
+  transition: transform 0.2s ease;
+}
+
+.floating-chat:hover {
+  transform: scale(1.1);
+  text-decoration: none;
+  color: white;
+}
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -350px; /* Hidden by default */
+  width: 350px;
+  height: 100%;
+  background-color: white;
+  box-shadow: -3px 0 15px rgba(0, 0, 0, 0.2);
+  transition: right 0.3s ease;
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.cart-sidebar.open {
+  right: 0; /* Slide in */
+}
+
+/* Optional: Scrollbar styling */
+.cart-sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cart-sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
